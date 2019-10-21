@@ -7,4 +7,5 @@ The code base contains roughly 280 cpp files nearly complete without any helpful
 
 ## Picture
 
-![huhu](docs/images/uml/png/Model!Design!povmodeler!Packaging_3.png)
+![huhu](docs/images/uml/png/Model_Design_povmodeler_Packaging_3.png)
+![da](docs/images/uml/png/Model_Design_povmodeler_Packaging_3.png)
