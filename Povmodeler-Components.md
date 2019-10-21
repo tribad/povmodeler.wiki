@@ -3,8 +3,10 @@ The original povmodeler has been a KDE application and supported the KPart inter
 
 So we have two toplevel components represented by the two main classes.
 
-[[PMShell|PMShell-Class]]
-[[PMPart |PMPart-Class]]
+* [[PMShell|PMShell-Class]]
+* [[PMPart |PMPart-Class]]
+
+The PMPart class is not split into components. Like in [[my first idea|New-Component-Architecture]]
 
 ## Toolbars and Menubar
 As the KDE components have been stripped from the code this easy incorporation into other applications will not work anymore. It seems for now that there is not even an alternate way in plain Qt5.
