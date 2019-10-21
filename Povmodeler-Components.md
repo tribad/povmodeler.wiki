@@ -1,7 +1,7 @@
 # Components
 The original povmodeler has been a KDE application and supported the KPart interface to allow others to use the PMPart-class as a povmodeler model viewer.
 
-So we have two toplevel components.
+So we have two toplevel components represented by the two main classes.
 
 [[PMShell|PMShell-Class]]
 [[PMPart |PMPart-Class]]
