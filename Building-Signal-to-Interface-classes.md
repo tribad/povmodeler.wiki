@@ -1,1 +1,1 @@
-![signal interfacing](https://github.com/tribad/povmodeler/blob/newui/docs/images/uml/png/Model!Alternate%20Design!Signal%20handling%20overview_8.pnghttps://github.com/tribad/povmodeler/blob/newui/docs/images/uml/png/Model!Alternate%20Design!Signal%20handling%20overview_8.png)
+![signal interfacing](https://github.com/tribad/povmodeler/blob/newui/docs/images/uml/png/Model!Alternate%20Design!Signal%20handling%20overview_8.png)
