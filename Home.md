@@ -1,5 +1,7 @@
 # povmodeler 
-I did a restart for the povmodeler tool. It is split into three components 
+I did a restart for the povmodeler tool. I will use my favorit UML-Modeller and a code generation tool to do a lot of work automaticly.
+
+The new approach is split into three components 
 
 ![System Description](https://github.com/tribad/povmodeler/blob/develop/docs/png/Model/System%20Description_10.png)
 
