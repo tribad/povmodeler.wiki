@@ -3,7 +3,7 @@ I did a restart for the povmodeler tool. I will use my favorit UML-Modeller and 
 
 The new approach is split into three components 
 
-![System Description](https://github.com/tribad/povmodeler/blob/develop/docs/png/Model/System%20Description_10.png)
+![System Description](https://github.com/tribad/povmodeler/blob/develop/docs/png/Model/System%20Description_2.png)
 
 ## modeller
 The modeller will run on the workstation and is connected with the model store. This is a future scenario. The initial development will link the model store directly to the modeller only working on the local storage.
