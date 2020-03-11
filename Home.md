@@ -6,7 +6,7 @@ The new approach is split into three components
 ![System Description](https://github.com/tribad/povmodeler/blob/develop/docs/png/Model/System%20Description_2.png)
 
 ## modeller
-The [modeller | The modeller class] will run on the workstation and is connected with the model store. This is a future scenario. The initial development will link the model store directly to the modeller only working on the local storage.
+The [modeller](modeller/the-modeller-class) will run on the workstation and is connected with the model store. This is a future scenario. The initial development will link the model store directly to the modeller only working on the local storage.
 
 But all communication with the model store can be implemeneted, as it later makes no difference in the code.
 
