@@ -5,4 +5,4 @@ The model store thread handles the communication with the model store. In the fi
 
 ![Main Classes](https://github.com/tribad/povmodeler/blob/develop/docs/png/Model/Realization/modeller/main_3.png)
 
-As the development goal would be the multi-user modelling solution the communication with the model store is done through messages. This is why the model store thread is a message thread with a queue inside to hold the messages to be delivered from and to the model store.
+As the development goal would be the multi-user modelling solution the communication with the model store is done through messages. This is why the [model store thread](the-model-store-thread) is a message thread with a queue inside to hold the messages to be delivered from and to the model store.
