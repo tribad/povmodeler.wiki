@@ -12,3 +12,4 @@ As the development goal would be the multi-user modelling solution the communica
 The [GUI](the-modeller-gui) binds all activities that are related to the user interaction into a collection of classes.
 
 ## The Model
+This is a local copy of the model that should be stored in the model store.
