@@ -4,4 +4,4 @@ It can be viewed as some sort of cache for the local work. Especially because we
 
 It provides to interfaces into the two directions data are moved in and out. The GUI does the manipulation of the local model and then updates need to be signaled to the model store. And the other way around, if someone changes some data in the, later available, model store the model needs update the local model and signal changes to the GUI.
 
-![The local model interfacing](https://github.com/tribad/povmodeler/blob/develop/docs/png/Model/Realization/modeller/Model/The%20local%20Model_24.png)
+![The local model interfacing](https://github.com/tribad/povmodeler/blob/develop/docs/png/Model/Realization/modeller/Model/The%20local%20Model_8.png)
