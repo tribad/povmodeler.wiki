@@ -7,4 +7,4 @@ The mMsgToModeller interface only contains a few methods that are needed to pass
 Using an interface class here is done to prevent the model store thread from including all the headers that are needed for the implementation of the [local model](the-local-model).
 As the mMsgToModeller member is a reference to the interface we must initialize it with the constructor of the CModelStoreThread class.
 
-![Model Store Thread Overview](https://github.com/tribad/povmodeler/blob/develop/docs/png/Model/Realization/modeller/Model%20Store%20Thread_4.png)
+![Model Store Thread Overview](https://github.com/tribad/povmodeler/blob/develop/docs/png/Model/Realization/modeller/Model_Store_Thread.png)
